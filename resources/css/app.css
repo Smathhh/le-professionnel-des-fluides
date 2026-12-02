@@ -15,68 +15,99 @@ html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
     background-color: #f7f8fa;
-    color: #0f172a;
+    color: #1e2430;
 }
 
 [dir="rtl"] {
     font-family: var(--font-arabic), var(--font-sans);
 }
 
-/* TasteFlow Design System Utilities */
+/* Browser surfaces: selection, focus ring, scrollbar, tabular numerals */
+::selection {
+    background-color: #c81e2b;
+    color: #ffffff;
+}
+
+:focus-visible {
+    outline: 2px solid #c81e2b;
+    outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eef1f5;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 9999px;
+    border: 2px solid #eef1f5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1e2430;
+}
+
+h1, h2, h3 {
+    text-wrap: balance;
+}
+
+.tf-tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+/* PHEM Engineering Workbench Surfaces */
 .tf-surface {
     background: #ffffff;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03), 0 8px 24px -12px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(30, 36, 48, 0.09);
+    box-shadow: 0 2px 6px rgba(30, 36, 48, 0.04), 0 12px 28px -12px rgba(30, 36, 48, 0.09);
 }
 
 .tf-surface-hover {
-    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+    transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
 }
 
 .tf-surface-hover:hover {
-    transform: translateY(-4px);
-    border-color: rgba(200, 30, 43, 0.30);
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04), 0 20px 40px -16px rgba(200, 30, 43, 0.14);
+    transform: translateY(-3px);
+    border-color: rgba(200, 30, 43, 0.32);
+    box-shadow: 0 6px 16px rgba(30, 36, 48, 0.06), 0 22px 40px -16px rgba(200, 30, 43, 0.16);
 }
 
 .tf-obsidian {
-    background: radial-gradient(120% 120% at 0% 0%, #262d3d 0%, #161a24 55%, #0e1118 100%);
+    background: radial-gradient(120% 120% at 0% 0%, #262d3d 0%, #181d27 55%, #0f131b 100%);
 }
 
 .tf-mesh-light {
     background-color: #f7f8fa;
     background-image:
-        radial-gradient(at 15% 10%, rgba(200, 30, 43, 0.07) 0px, transparent 50%),
-        radial-gradient(at 85% 0%, rgba(30, 36, 48, 0.06) 0px, transparent 45%);
-}
-
-.tf-grid-subtle {
-    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-                      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-    background-size: 36px 36px;
+        radial-gradient(at 15% 10%, rgba(200, 30, 43, 0.06) 0px, transparent 50%),
+        radial-gradient(at 85% 0%, rgba(30, 36, 48, 0.05) 0px, transparent 45%);
 }
 
 .tf-dots-light {
-    background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(30, 36, 48, 0.08) 1px, transparent 1px);
     background-size: 20px 20px;
 }
 
-/* Custom WhatsApp pulse animations */
 @keyframes pulse-ring {
     0% {
         transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65);
+        box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.6);
     }
     70% {
         transform: scale(1);
-        box-shadow: 0 0 0 16px rgba(16, 185, 129, 0);
+        box-shadow: 0 0 0 14px rgba(5, 150, 105, 0);
     }
     100% {
         transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+        box-shadow: 0 0 0 0 rgba(5, 150, 105, 0);
     }
 }
 
 .whatsapp-pulse {
-    animation: pulse-ring 2.5s infinite;
+    animation: pulse-ring 2.6s infinite;
 }

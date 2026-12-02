@@ -10,7 +10,7 @@
 <div class="tf-mesh-light border-b border-slate-200/80 py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
-            <div class="flex items-center gap-2 text-xs font-bold text-sky-600 uppercase tracking-[0.16em] mb-3">
+            <div class="flex items-center gap-2 text-xs font-bold text-[#C81E2B] uppercase tracking-[0.16em] mb-3">
                 <a href="{{ route('home') }}" class="hover:underline">Accueil</a>
                 <span>/</span>
                 <span>Services Techniques</span>
@@ -84,7 +84,7 @@
 <div class="bg-white py-20 border-y border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-14">
-            <span class="text-sky-600 font-bold text-[11px] uppercase tracking-[0.16em]">Méthodologie</span>
+            <span class="text-[#C81E2B] font-bold text-[11px] uppercase tracking-[0.16em]">Méthodologie</span>
             <h2 class="text-3xl font-extrabold text-slate-950 mt-2 mb-3">
                 Comment se déroule notre intervention ?
             </h2>
@@ -100,7 +100,7 @@
                 <p class="text-slate-500 text-xs leading-relaxed">Vous nous contactez sur WhatsApp ou par téléphone avec votre besoin.</p>
             </div>
             <div class="tf-surface p-6 rounded-2xl text-center">
-                <div class="w-11 h-11 mx-auto rounded-full bg-sky-600 text-white font-mono font-bold text-base flex items-center justify-center mb-4">02</div>
+                <div class="w-11 h-11 mx-auto rounded-full bg-[#C81E2B] text-white font-mono font-bold text-base flex items-center justify-center mb-4">02</div>
                 <h3 class="font-bold text-slate-900 text-base mb-2">Diagnostic &amp; Devis</h3>
                 <p class="text-slate-500 text-xs leading-relaxed">Évaluation technique sur site ou à distance et devis transparent.</p>
             </div>

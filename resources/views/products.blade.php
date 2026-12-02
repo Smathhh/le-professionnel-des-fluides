@@ -11,7 +11,7 @@
 <div class="tf-mesh-light border-b border-slate-200/80 py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
-            <div class="flex items-center gap-2 text-xs font-bold text-sky-600 uppercase tracking-[0.16em] mb-3">
+            <div class="flex items-center gap-2 text-xs font-bold text-[#C81E2B] uppercase tracking-[0.16em] mb-3">
                 <a href="{{ route('home') }}" class="hover:underline">Accueil</a>
                 <span>/</span>
                 <span>Catalogue Produits</span>
@@ -31,7 +31,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">✓</div>
+                <div class="w-9 h-9 rounded-xl bg-rose-50 text-[#C81E2B] flex items-center justify-center shrink-0">✓</div>
                 <div>
                     <h2 class="text-xs font-bold text-slate-900">Disponibilité Immédiate</h2>
                     <p class="text-[11px] text-slate-500">Stock permanent à Casablanca</p>
@@ -93,7 +93,7 @@
                             <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}" class="w-full h-full object-cover">
                         @else
                             <div class="text-center p-6">
-                                <div class="w-16 h-16 mx-auto rounded-2xl bg-white shadow-sm flex items-center justify-center text-sky-600 mb-2">
+                                <div class="w-16 h-16 mx-auto rounded-2xl bg-white shadow-sm flex items-center justify-center text-[#C81E2B] mb-2">
                                     <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
                                     </svg>

@@ -14,7 +14,7 @@
 <div class="tf-mesh-light border-b border-slate-200/80 py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
-            <div class="flex items-center gap-2 text-xs font-bold text-sky-600 uppercase tracking-[0.16em] mb-3">
+            <div class="flex items-center gap-2 text-xs font-bold text-[#C81E2B] uppercase tracking-[0.16em] mb-3">
                 <a href="{{ route('home') }}" class="hover:underline">Accueil</a>
                 <span>/</span>
                 <span>À Propos</span>
@@ -33,7 +33,7 @@
 <div class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
         <div class="lg:col-span-7">
-            <span class="text-sky-600 font-bold text-[11px] uppercase tracking-[0.16em]">Notre Histoire &amp; Mission</span>
+            <span class="text-[#C81E2B] font-bold text-[11px] uppercase tracking-[0.16em]">Notre Histoire &amp; Mission</span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950 mt-3 mb-6 leading-tight tracking-tight">
                 Une Expertise Reconnue au Service de l'Industrie Marocaine
             </h2>
@@ -54,7 +54,7 @@
 
             <div class="grid grid-cols-2 gap-6 pt-6 border-t border-slate-200">
                 <div>
-                    <h3 class="font-extrabold text-2xl text-sky-600 mb-1 font-mono">100% Conforme</h3>
+                    <h3 class="font-extrabold text-2xl text-[#C81E2B] mb-1 font-mono">100% Conforme</h3>
                     <p class="text-xs text-slate-500">Normes de sécurité et conformité réglementaire marocaine.</p>
                 </div>
                 <div>
@@ -80,15 +80,15 @@
                         <a href="https://wa.me/{{ $rawWhatsapp }}" target="_blank" class="text-white hover:text-emerald-400 font-bold">{{ $displayWhatsapp }}</a>
                     </div>
                     <div class="flex items-center justify-between gap-3">
-                        <span class="text-sky-400 font-semibold">Téléphone</span>
-                        <a href="tel:{{ $rawWhatsapp }}" class="text-white hover:text-sky-400 font-bold">{{ $displayPhone }}</a>
+                        <span class="text-rose-400 font-semibold">Téléphone</span>
+                        <a href="tel:{{ $rawWhatsapp }}" class="text-white hover:text-rose-400 font-bold">{{ $displayPhone }}</a>
                     </div>
                     <div class="flex items-center justify-between gap-3">
-                        <span class="text-sky-400 font-semibold">Courriel</span>
+                        <span class="text-rose-400 font-semibold">Courriel</span>
                         <span class="text-slate-300">{{ $email }}</span>
                     </div>
                     <div class="flex items-center justify-between gap-3">
-                        <span class="text-sky-400 font-semibold">Adresse</span>
+                        <span class="text-rose-400 font-semibold">Adresse</span>
                         <span class="text-slate-300 text-right">{{ $address }}</span>
                     </div>
                 </div>
@@ -107,7 +107,7 @@
     <!-- 3 Values -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="tf-surface tf-surface-hover rounded-3xl p-8">
-            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-[#C81E2B] flex items-center justify-center mb-6">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             </div>
             <h3 class="text-xl font-extrabold text-slate-950 mb-2">Excellence Technique</h3>

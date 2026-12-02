@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "world": "Engineering Catalog & Live Devis Workbench",
+  "seed": "seed:9264452385e642bc",
+  "colors": {
+    "ground": "#F7F8FA",
+    "surface": "#FFFFFF",
+    "ink": "#1E2430",
+    "accent": "#C81E2B",
+    "action": "#059669",
+    "muted": "#475569"
+  },
+  "fonts": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "arabic": "Cairo"
+  }
+}

@@ -13,7 +13,7 @@
 <div class="tf-mesh-light border-b border-slate-200/80 py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
-            <div class="flex items-center gap-2 text-xs font-bold text-sky-600 uppercase tracking-[0.16em] mb-3">
+            <div class="flex items-center gap-2 text-xs font-bold text-[#C81E2B] uppercase tracking-[0.16em] mb-3">
                 <a href="{{ route('home') }}" class="hover:underline">Accueil</a>
                 <span>/</span>
                 <span>Contact &amp; Devis</span>
@@ -58,27 +58,27 @@
                 <h2 class="text-xl font-bold text-slate-950 border-b border-slate-100 pb-4">Nos Coordonnées</h2>
 
                 <div class="flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-rose-50 text-[#C81E2B] flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                     </div>
                     <div>
                         <span class="block text-xs font-semibold text-slate-500 uppercase">Téléphone Direct</span>
-                        <a href="tel:{{ $rawWhatsapp }}" class="text-base font-bold text-slate-950 hover:text-sky-600 transition">{{ $displayPhone }}</a>
+                        <a href="tel:{{ $rawWhatsapp }}" class="text-base font-bold text-slate-950 hover:text-[#C81E2B] transition">{{ $displayPhone }}</a>
                     </div>
                 </div>
 
                 <div class="flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-rose-50 text-[#C81E2B] flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                     </div>
                     <div>
                         <span class="block text-xs font-semibold text-slate-500 uppercase">Courrier Électronique</span>
-                        <a href="mailto:{{ $email }}" class="text-base font-bold text-slate-950 hover:text-sky-600 transition">{{ $email }}</a>
+                        <a href="mailto:{{ $email }}" class="text-base font-bold text-slate-950 hover:text-[#C81E2B] transition">{{ $email }}</a>
                     </div>
                 </div>
 
                 <div class="flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-rose-50 text-[#C81E2B] flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                     </div>
                     <div>
@@ -88,7 +88,7 @@
                 </div>
 
                 <div class="flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-rose-50 text-[#C81E2B] flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                     </div>
                     <div>
@@ -103,7 +103,7 @@
         <!-- Right Form (7 cols) -->
         <div class="lg:col-span-7">
             <div class="tf-surface rounded-3xl p-8 sm:p-10">
-                <span class="text-sky-600 font-bold text-[11px] uppercase tracking-[0.16em]">Formulaire en ligne</span>
+                <span class="text-[#C81E2B] font-bold text-[11px] uppercase tracking-[0.16em]">Formulaire en ligne</span>
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-2 mb-2">
                     Envoyez-nous votre demande
                 </h2>
@@ -123,14 +123,14 @@
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Votre Nom Complet *</label>
                             <input type="text" name="name" required
-                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition"
+                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#C81E2B] focus:bg-white transition"
                                    placeholder="Ex: Mohammed Alami"
                                    value="{{ old('name') }}">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Adresse Email *</label>
                             <input type="email" name="email" required
-                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition"
+                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#C81E2B] focus:bg-white transition"
                                    placeholder="alami@entreprise.ma"
                                    value="{{ old('email') }}">
                         </div>
@@ -140,13 +140,13 @@
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Numéro de Téléphone *</label>
                             <input type="tel" name="phone" required
-                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition"
+                                   class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#C81E2B] focus:bg-white transition"
                                    placeholder="06 XX XX XX XX"
                                    value="{{ old('phone') }}">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Type d'Intervention</label>
-                            <select name="service_type" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition">
+                            <select name="service_type" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#C81E2B] focus:bg-white transition">
                                 <option value="hydraulique">Maintenance Machine Hydraulique</option>
                                 <option value="pneumatique">Maintenance Machine Pneumatique</option>
                                 <option value="revision">Révision Pompes / Vérins / Compresseurs</option>
@@ -160,12 +160,12 @@
                     <div>
                         <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Détails de votre besoin / Message *</label>
                         <textarea name="message" required rows="5"
-                                  class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition"
+                                  class="w-full px-4 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#C81E2B] focus:bg-white transition"
                                   placeholder="Décrivez votre projet, localisation du chantier et vos contraintes de délais...">{{ old('message') }}</textarea>
                     </div>
 
                     <button type="submit"
-                            class="w-full bg-[#090d16] hover:bg-sky-600 text-white font-extrabold py-4 px-6 rounded-xl shadow-lg transition text-base">
+                            class="w-full bg-[#090d16] hover:bg-[#C81E2B] text-white font-extrabold py-4 px-6 rounded-xl shadow-lg transition text-base">
                         Envoyer la demande de devis
                     </button>
 
