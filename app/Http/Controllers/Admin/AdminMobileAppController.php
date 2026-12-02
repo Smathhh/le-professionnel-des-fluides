@@ -110,6 +110,7 @@ class AdminMobileAppController extends Controller
         \App\Services\NoSqlStore::delete('products', $id);
 
         $product->delete();
+        \Illuminate\Support\Facades\Cache::forget('api_mobile_products_list');
 
         return redirect()->route('admin.mobile.uploader')->with('success', 'Pièce supprimée.');
     }

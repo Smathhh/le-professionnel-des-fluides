@@ -99,4 +99,22 @@ class WebsitePagesTest extends TestCase
         $response->assertSee('GREIF PACKAGING');
         $response->assertSee('Total Général H.T');
     }
+
+    public function test_deleted_product_does_not_reappear_on_refresh(): void
+    {
+        $admin = User::where('email', 'admin@phemindustrie.ma')->first();
+        $product = \App\Models\Product::create([
+            'name' => 'TEMP DELETE TEST',
+            'description' => 'Should stay deleted',
+            'price' => 100,
+            'category' => 'Hydraulique',
+            'is_active' => true,
+            'order' => 1,
+        ]);
+        \App\Services\NoSqlStore::save('products', $product->toArray());
+
+        $this->actingAs($admin)->delete('/admin/products/' . $product->id)->assertRedirect();
+
+        $this->get('/products')->assertStatus(200)->assertDontSee('TEMP DELETE TEST');
+    }
 }

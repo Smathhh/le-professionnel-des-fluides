@@ -84,6 +84,7 @@ class AdminProductController extends Controller
         
         \App\Services\NoSqlStore::delete('products', $product->id);
         $product->delete();
+        \Illuminate\Support\Facades\Cache::forget('api_mobile_products_list');
 
         return redirect()->route('admin.products.index')->with('success', 'Product deleted successfully');
     }

@@ -149,7 +149,10 @@ class NoSqlStore
             }
         }
 
-        // 3. Sync NoSQL products into SQLite if table is empty
+        // 3. Sync NoSQL products into SQLite ONLY if the products table is empty
+        if (Product::count() > 0) {
+            return;
+        }
         $nosqlProducts = static::all('products');
         if (!empty($nosqlProducts)) {
             foreach ($nosqlProducts as $item) {
