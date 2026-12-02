@@ -86,6 +86,7 @@ class WebsitePagesTest extends TestCase
             $product = \App\Models\Product::create([
                 'name' => 'MANOMETRE TEST',
                 'description' => 'Manometre haute pression',
+                'image' => 'default.jpg',
                 'price' => 220,
                 'category' => 'hydraulique',
                 'is_active' => true,
@@ -106,6 +107,7 @@ class WebsitePagesTest extends TestCase
         $product = \App\Models\Product::create([
             'name' => 'TEMP DELETE TEST',
             'description' => 'Should stay deleted',
+            'image' => 'default.jpg',
             'price' => 100,
             'category' => 'Hydraulique',
             'is_active' => true,

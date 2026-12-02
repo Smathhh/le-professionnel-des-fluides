@@ -41,12 +41,19 @@ class SecurityTest extends TestCase
      */
     public function test_unauthorized_user_cannot_delete_piece(): void
     {
-        $product = Product::first();
-        if ($product) {
-            $response = $this->delete(route('admin.mobile.destroy', $product->id));
-            $response->assertStatus(403);
-            $this->assertDatabaseHas('products', ['id' => $product->id]);
-        }
+        $product = Product::first() ?? Product::create([
+            'name' => 'Protected Item',
+            'description' => 'Test',
+            'image' => 'default.jpg',
+            'price' => 100,
+            'category' => 'Hydraulique',
+            'is_active' => true,
+            'order' => 1,
+        ]);
+
+        $response = $this->delete(route('admin.mobile.destroy', $product->id));
+        $response->assertStatus(403);
+        $this->assertDatabaseHas('products', ['id' => $product->id]);
     }
 
     /**
